@@ -1,0 +1,24 @@
+# Private reference media (keep out of public GitHub repositories)
+06_reference_media/
+*.mp4
+*.mov
+*.avi
+*.wav
+
+# CAD locks, backups & temporary files
+*.lock
+*.bak
+*.FCBak
+.~*
+*.tmp
+
+# Release archives (attach to GitHub Releases instead of committing to git history)
+releases/*.zip
+
+# Python & OS clutter
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+desktop.ini

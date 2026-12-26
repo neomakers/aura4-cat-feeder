@@ -1,0 +1,828 @@
+{
+  "design_name": "AURA-4 V5 (FDM\u4f18\u53162\u5934\u74f6\u76d6\u952f\u9f7f\u529f\u80fd\u87ba\u7eb9 \u00b7 240\u00b0\u5feb\u62e7 \u00b7 \u00b130\u00b0\u5168\u5bf9\u79f0 \u00b7 \u65e0\u7f1d\u9525\u9762\u82b1\u6735/\u732b\u722a\u87ba\u6bcd \u00b7 5\u00d745\u00b0\u4e09\u89d2\u5bf9\u4f4d\u9f7f \u00b7 4\u5934\u65cb\u5408\u5e95\u5ea7)",
+  "glb_path": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\aura4_4bowl_showcase.glb",
+  "studio_png": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\aura4_studio_4view.png",
+  "section_exploded_png": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\aura4_section_and_exploded.png",
+  "topfront_check_png": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\aura4_topfront_check.png",
+  "rear_sawtooth_png": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\aura4_v4_rear_sawtooth.png",
+  "nut_and_thread_closeup_png": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\aura4_v3_nut_and_thread_closeup.png",
+  "webgl_payload": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\aura4_webgl_payload.json",
+  "webgl_payload_bytes": 353318,
+  "big_face_opening_audit": {
+    "Z_95mm": {
+      "width_mm": 130.9,
+      "rim_y_mm": -66.1
+    },
+    "Z_105mm": {
+      "width_mm": 157.8,
+      "rim_y_mm": -49.2
+    },
+    "Z_115mm": {
+      "width_mm": 171.1,
+      "rim_y_mm": -36.5
+    },
+    "Z_125mm": {
+      "width_mm": 177.9,
+      "rim_y_mm": -26.9
+    },
+    "Z_135mm": {
+      "width_mm": 179.8,
+      "rim_y_mm": -19.1
+    },
+    "Z_150mm": {
+      "width_mm": 174.7,
+      "rim_y_mm": -10.0
+    },
+    "Z_165mm": {
+      "width_mm": 160.9,
+      "rim_y_mm": -3.4
+    },
+    "Z_180mm": {
+      "width_mm": 137.3,
+      "rim_y_mm": 1.2
+    },
+    "top_brow_y_mm": 4.8,
+    "top_brow_z_mm": 207.9
+  },
+  "alignment_teeth_spec": {
+    "type": "5x 45-deg triangular sawtooth interlocking lugs (Collar male) & V-notches (Dome female, lining intact)",
+    "teeth_angles_deg": [
+      0.0,
+      60.0,
+      90.0,
+      120.0,
+      180.0
+    ],
+    "base_width_mm": 12.0,
+    "height_mm": 5.4,
+    "top_flat_width_mm": 1.2,
+    "flank_clearance_mm": 0.3,
+    "twist_lock_3deg_mm3": 179.59
+  },
+  "dome_collar_fastener_spec": {
+    "type": "4x symmetric (\u00b130\u00b0) FDM 2-start asymmetric bottle-cap buttress split-threaded studs (0 metal hardware) + \u00d830.0mm 5-petal blossom / \u00d828.8mm seamless cat-paw wing-nuts + 360\u00b0 stepped spigot",
+    "bolt_angles_deg": [
+      30.0,
+      150.0,
+      210.0,
+      330.0
+    ],
+    "stud_x_seat_mm": 94.4,
+    "stud_len_mm": 8.8,
+    "stud_starts": 2,
+    "stud_pitch_mm": 5.4,
+    "stud_lead_mm": 10.8,
+    "stud_root_dia_mm": 14.0,
+    "stud_crest_dia_mm": 17.6,
+    "tooth_profile": "Asymmetric FDM zero-support buttress (38\u00b0 pull-out flank = 52\u00b0 overhang, 45\u00b0 print/lead-in flank, 0.86 mm blunt crest, dead-flush face-down inlay)",
+    "radial_clearance_mm": 0.4,
+    "axial_clearance_load_flank_mm": 0.3,
+    "axial_clearance_ramp_flank_mm": 0.34,
+    "axial_clearance_total_mm": 0.64,
+    "twist_deg_to_tighten": 240.0,
+    "turns_to_tighten": 0.67,
+    "stud_thr_lo_vol_mm3": 842.6,
+    "stud_thr_hi_vol_mm3": 842.6,
+    "stud_split_symmetry_diff_pct": 0.0,
+    "nut_variants": [
+      "\u00d830.0mm 5-petal daisy blossom (Bays 1 & 3)",
+      "\u00d828.8mm seamless tapered 4-toe cat paw (Bays 2 & 4)"
+    ],
+    "spigot_radial_mm": [
+      89.2,
+      91.0
+    ],
+    "spigot_z_mm": [
+      78.4,
+      81.2
+    ]
+  },
+  "thread_spec": {
+    "type": "4-start 45-deg FDM trapezoidal helical twist-lock",
+    "starts": 4,
+    "pitch_mm": 7.0,
+    "lead_mm": 28.0,
+    "male_root_r_mm": 82.8,
+    "male_crest_r_mm": 84.6,
+    "radial_clearance_mm": 0.4,
+    "axial_clearance_mm": 0.75,
+    "engagement_z_mm": [
+      13.0,
+      29.5
+    ],
+    "clocked_stop_deg": [
+      84.0,
+      96.0
+    ],
+    "stop_relief_deg": [
+      46.0,
+      96.8
+    ]
+  },
+  "single_pod_no_nuts_bbox_mm": [
+    188.5,
+    188.5,
+    207.88
+  ],
+  "single_pod_bbox_mm": [
+    197.6,
+    188.5,
+    207.88
+  ],
+  "comfort_row_bbox_mm": [
+    893.17,
+    188.5,
+    207.88
+  ],
+  "tight_row_length_mm": 851.6,
+  "tight_nut_to_nut_gap_mm": 3.89,
+  "front_bowl_rim_z_mm": 90.97,
+  "rear_bowl_rim_z_mm": 124.62,
+  "all_valid": true,
+  "overlap_count": 0,
+  "overlaps": [],
+  "tight_overlap_count": 0,
+  "tight_overlaps": [],
+  "nut_screw_overlap_count": 0,
+  "nut_screw_overlaps": [],
+  "dome_nut_lift_lock_mm3": 291.95,
+  "nut_radial_lock_mm3": 86.96,
+  "dome_align_twist_lock_mm3": 179.59,
+  "helical_unscrew_overlap_count": 0,
+  "helical_overlaps": [],
+  "straight_pull_lock_mm3": 2487.71,
+  "liftoff_overlap_count": 0,
+  "liftoff_overlaps": [],
+  "print_plates": {
+    "plate1a_fluted_collar_x4": {
+      "step": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1a_fluted_collar_x4.step",
+      "stls": [
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1a_fluted_collar_x4_collar_alabaster_petg.stl"
+      ],
+      "bbox_mm": [
+        188.5,
+        188.5,
+        71.93
+      ],
+      "fits_200x220_bed": true
+    },
+    "plate1b_canopy_dome_x4": {
+      "step": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1b_canopy_dome_x4.step",
+      "stls": [
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1b_canopy_dome_x4_dome_alabaster_petg.stl",
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1b_canopy_dome_x4_lining_morandi_petg.stl"
+      ],
+      "bbox_mm": [
+        186.41,
+        186.39,
+        129.79
+      ],
+      "fits_200x220_bed": true
+    },
+    "plate1c_twist_nuts_x16": {
+      "step": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1c_twist_nuts_x16.step",
+      "stls": [
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1c_twist_nuts_x16_flower_nut_morandi_petg.stl",
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1c_twist_nuts_x16_flower_center_cream_petg.stl",
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1c_twist_nuts_x16_catpaw_nut_morandi_petg.stl",
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate1c_twist_nuts_x16_catpaw_pads_cream_petg.stl"
+      ],
+      "bbox_mm": [
+        85.05,
+        29.49,
+        11.65
+      ],
+      "fits_200x220_bed": true
+    },
+    "plate2_core_base_x4": {
+      "step": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate2_core_base_x4.step",
+      "stls": [
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate2_core_base_x4_core_cream_petg.stl",
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate2_core_base_x4_plinth_charcoal_tpu.stl",
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate2_core_base_x4_bowl_pads_tpu.stl"
+      ],
+      "bbox_mm": [
+        177.1,
+        177.15,
+        124.27
+      ],
+      "fits_200x220_bed": true
+    },
+    "plate3_bowl_ring_x4": {
+      "step": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate3_bowl_ring_x4.step",
+      "stls": [
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate3_bowl_ring_x4_collar_morandi_petg.stl"
+      ],
+      "bbox_mm": [
+        153.91,
+        153.96,
+        9.35
+      ],
+      "fits_200x220_bed": true
+    },
+    "plate4a_comfort_bridge_x3": {
+      "step": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate4a_comfort_bridge_x3.step",
+      "stls": [
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate4a_comfort_bridge_x3_bridge_alabaster_petg.stl",
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate4a_comfort_bridge_x3_bridge_charcoal_tpu.stl"
+      ],
+      "bbox_mm": [
+        98.0,
+        52.09,
+        11.09
+      ],
+      "fits_200x220_bed": true
+    },
+    "plate4b_tight_key_x3": {
+      "step": "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate4b_tight_key_x3.step",
+      "stls": [
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate4b_tight_key_x3_key_alabaster_petg.stl",
+        "C:\\Users\\ufo00\\.gemini\\antigravity\\scratch\\cat_feeder_4bowl\\aura4\\print_aura4_plate4b_tight_key_x3_key_charcoal_tpu.stl"
+      ],
+      "bbox_mm": [
+        84.0,
+        52.09,
+        11.09
+      ],
+      "fits_200x220_bed": true
+    }
+  },
+  "solids_audit": [
+    {
+      "name": "Bay1_Plinth_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 110.53,
+      "bbox_mm": [
+        159.6,
+        161.0,
+        11.0
+      ]
+    },
+    {
+      "name": "Bay1_Core_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 1297.35,
+      "bbox_mm": [
+        242.68,
+        242.68,
+        123.95
+      ]
+    },
+    {
+      "name": "Bay1_BowlPads_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 3,
+      "volume_cm3": 1.08,
+      "bbox_mm": [
+        127.82,
+        108.22,
+        33.48
+      ]
+    },
+    {
+      "name": "Bay1_BowlRim_Accent",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 38.11,
+      "bbox_mm": [
+        153.8,
+        149.88,
+        47.23
+      ]
+    },
+    {
+      "name": "Bay1_Collar_Fluted_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 239.65,
+      "bbox_mm": [
+        243.83,
+        243.83,
+        83.26
+      ]
+    },
+    {
+      "name": "Bay1_Dome_Canopy_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 127.11,
+      "bbox_mm": [
+        406.5,
+        347.5,
+        270.28
+      ]
+    },
+    {
+      "name": "Bay1_Lining_Accent",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 95.73,
+      "bbox_mm": [
+        406.5,
+        347.5,
+        270.28
+      ]
+    },
+    {
+      "name": "Bay1_TwistNuts_Flower",
+      "valid": true,
+      "closed": true,
+      "solids": 4,
+      "volume_cm3": 16.8,
+      "bbox_mm": [
+        197.6,
+        131.08,
+        29.12
+      ]
+    },
+    {
+      "name": "Bay1_NutInlays_Cream",
+      "valid": true,
+      "closed": true,
+      "solids": 4,
+      "volume_cm3": 0.33,
+      "bbox_mm": [
+        187.9,
+        113.45,
+        8.6
+      ]
+    },
+    {
+      "name": "Bay1_RefBowl_130x62",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 135.38,
+      "bbox_mm": [
+        130.0,
+        129.59,
+        85.7
+      ]
+    },
+    {
+      "name": "Bay2_Plinth_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 110.53,
+      "bbox_mm": [
+        159.6,
+        161.0,
+        11.0
+      ]
+    },
+    {
+      "name": "Bay2_Core_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 1297.35,
+      "bbox_mm": [
+        242.68,
+        242.68,
+        123.95
+      ]
+    },
+    {
+      "name": "Bay2_BowlPads_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 3,
+      "volume_cm3": 1.08,
+      "bbox_mm": [
+        127.82,
+        108.22,
+        33.48
+      ]
+    },
+    {
+      "name": "Bay2_BowlRim_Accent",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 38.11,
+      "bbox_mm": [
+        153.8,
+        149.88,
+        47.23
+      ]
+    },
+    {
+      "name": "Bay2_Collar_Fluted_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 239.65,
+      "bbox_mm": [
+        243.83,
+        243.83,
+        83.26
+      ]
+    },
+    {
+      "name": "Bay2_Dome_Canopy_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 127.11,
+      "bbox_mm": [
+        406.5,
+        347.5,
+        270.28
+      ]
+    },
+    {
+      "name": "Bay2_Lining_Accent",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 95.73,
+      "bbox_mm": [
+        406.5,
+        347.5,
+        270.28
+      ]
+    },
+    {
+      "name": "Bay2_TwistNuts_CatPaw",
+      "valid": true,
+      "closed": true,
+      "solids": 4,
+      "volume_cm3": 16.4,
+      "bbox_mm": [
+        196.8,
+        130.14,
+        28.8
+      ]
+    },
+    {
+      "name": "Bay2_NutInlays_Cream",
+      "valid": true,
+      "closed": true,
+      "solids": 20,
+      "volume_cm3": 0.88,
+      "bbox_mm": [
+        194.21,
+        124.38,
+        20.15
+      ]
+    },
+    {
+      "name": "Bay2_RefBowl_130x62",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 135.38,
+      "bbox_mm": [
+        130.0,
+        129.59,
+        85.7
+      ]
+    },
+    {
+      "name": "Bay3_Plinth_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 110.53,
+      "bbox_mm": [
+        159.6,
+        161.0,
+        11.0
+      ]
+    },
+    {
+      "name": "Bay3_Core_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 1297.35,
+      "bbox_mm": [
+        242.68,
+        242.68,
+        123.95
+      ]
+    },
+    {
+      "name": "Bay3_BowlPads_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 3,
+      "volume_cm3": 1.08,
+      "bbox_mm": [
+        127.82,
+        108.22,
+        33.48
+      ]
+    },
+    {
+      "name": "Bay3_BowlRim_Accent",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 38.11,
+      "bbox_mm": [
+        153.8,
+        149.88,
+        47.23
+      ]
+    },
+    {
+      "name": "Bay3_Collar_Fluted_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 239.65,
+      "bbox_mm": [
+        243.83,
+        243.83,
+        83.26
+      ]
+    },
+    {
+      "name": "Bay3_Dome_Canopy_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 127.11,
+      "bbox_mm": [
+        406.5,
+        347.5,
+        270.28
+      ]
+    },
+    {
+      "name": "Bay3_Lining_Accent",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 95.73,
+      "bbox_mm": [
+        406.5,
+        347.5,
+        270.28
+      ]
+    },
+    {
+      "name": "Bay3_TwistNuts_Flower",
+      "valid": true,
+      "closed": true,
+      "solids": 4,
+      "volume_cm3": 16.8,
+      "bbox_mm": [
+        197.6,
+        131.08,
+        29.12
+      ]
+    },
+    {
+      "name": "Bay3_NutInlays_Cream",
+      "valid": true,
+      "closed": true,
+      "solids": 4,
+      "volume_cm3": 0.33,
+      "bbox_mm": [
+        187.9,
+        113.45,
+        8.6
+      ]
+    },
+    {
+      "name": "Bay3_RefBowl_130x62",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 135.38,
+      "bbox_mm": [
+        130.0,
+        129.59,
+        85.7
+      ]
+    },
+    {
+      "name": "Bay4_Plinth_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 110.53,
+      "bbox_mm": [
+        159.6,
+        161.0,
+        11.0
+      ]
+    },
+    {
+      "name": "Bay4_Core_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 1297.35,
+      "bbox_mm": [
+        242.68,
+        242.68,
+        123.95
+      ]
+    },
+    {
+      "name": "Bay4_BowlPads_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 3,
+      "volume_cm3": 1.08,
+      "bbox_mm": [
+        127.82,
+        108.22,
+        33.48
+      ]
+    },
+    {
+      "name": "Bay4_BowlRim_Accent",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 38.11,
+      "bbox_mm": [
+        153.8,
+        149.88,
+        47.23
+      ]
+    },
+    {
+      "name": "Bay4_Collar_Fluted_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 239.65,
+      "bbox_mm": [
+        243.83,
+        243.83,
+        83.26
+      ]
+    },
+    {
+      "name": "Bay4_Dome_Canopy_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 127.11,
+      "bbox_mm": [
+        406.5,
+        347.5,
+        270.28
+      ]
+    },
+    {
+      "name": "Bay4_Lining_Accent",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 95.73,
+      "bbox_mm": [
+        406.5,
+        347.5,
+        270.28
+      ]
+    },
+    {
+      "name": "Bay4_TwistNuts_CatPaw",
+      "valid": true,
+      "closed": true,
+      "solids": 4,
+      "volume_cm3": 16.4,
+      "bbox_mm": [
+        196.8,
+        130.14,
+        28.8
+      ]
+    },
+    {
+      "name": "Bay4_NutInlays_Cream",
+      "valid": true,
+      "closed": true,
+      "solids": 20,
+      "volume_cm3": 0.88,
+      "bbox_mm": [
+        194.21,
+        124.38,
+        20.15
+      ]
+    },
+    {
+      "name": "Bay4_RefBowl_130x62",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 135.38,
+      "bbox_mm": [
+        130.0,
+        129.59,
+        85.7
+      ]
+    },
+    {
+      "name": "Bridge12_Comfort_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 24.69,
+      "bbox_mm": [
+        98.0,
+        52.32,
+        5.5
+      ]
+    },
+    {
+      "name": "Bridge12_Comfort_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 24.92,
+      "bbox_mm": [
+        98.0,
+        52.59,
+        5.5
+      ]
+    },
+    {
+      "name": "Bridge23_Comfort_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 24.69,
+      "bbox_mm": [
+        98.0,
+        52.32,
+        5.5
+      ]
+    },
+    {
+      "name": "Bridge23_Comfort_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 24.92,
+      "bbox_mm": [
+        98.0,
+        52.59,
+        5.5
+      ]
+    },
+    {
+      "name": "Bridge34_Comfort_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 24.69,
+      "bbox_mm": [
+        98.0,
+        52.32,
+        5.5
+      ]
+    },
+    {
+      "name": "Bridge34_Comfort_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 24.92,
+      "bbox_mm": [
+        98.0,
+        52.59,
+        5.5
+      ]
+    },
+    {
+      "name": "Optional_TightKey_PETG",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 20.68,
+      "bbox_mm": [
+        84.0,
+        52.32,
+        5.5
+      ]
+    },
+    {
+      "name": "Optional_TightKey_TPU",
+      "valid": true,
+      "closed": true,
+      "solids": 1,
+      "volume_cm3": 20.91,
+      "bbox_mm": [
+        84.0,
+        52.59,
+        5.5
+      ]
+    }
+  ]
+}

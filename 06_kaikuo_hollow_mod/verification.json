@@ -141,16 +141,45 @@
     }
   },
   "rejected_iterations": {
+    "v0_stepped_cavity": {
+      "core_mm3": 843336.8,
+      "reduction_pct": 35.0,
+      "shells": 1,
+      "need_support_mm2": 12791.6,
+      "reason": "three flat annular roofs (overhang 18/11/9 mm) -> support 12792 mm2; stepped cavity, not conformal",
+      "archive_step": "06_kaikuo_hollow_mod/iterations/print_aura4_plate2_core_base_x4_v0_stepped_cavity.step",
+      "archive_stl": "06_kaikuo_hollow_mod/iterations/print_aura4_plate2_core_base_x4_v0_stepped_cavity_core_cream_petg.stl",
+      "step_sha256": "407223279addc1065046bce894f7a087f017f44ee506fafd026b503f75f0bfc9",
+      "stl_sha256": "2e5e7b2439a7fcacc92e2ddade78ff0c77f69ec3cc38dae661d0aae5a6716058"
+    },
     "v1_cone_from_bottom": {
-      "core_mm3": 863077,
-      "reduction_pct": 33.5,
-      "reason": "cavity position not following bowl offset"
+      "core_mm3": 863076.7,
+      "reduction_pct": 33.47,
+      "shells": 1,
+      "need_support_mm2": 258.4,
+      "reason": "cavity position not following bowl offset (45deg cone from bottom, self-supporting but wrong requirement)",
+      "archive_step": "06_kaikuo_hollow_mod/iterations/print_aura4_plate2_core_base_x4_v1_cone_from_bottom.step",
+      "archive_stl": "06_kaikuo_hollow_mod/iterations/print_aura4_plate2_core_base_x4_v1_cone_from_bottom_core_cream_petg.stl",
+      "step_sha256": "0644eeb321bdf96fe72c24f464e83e43f208d3285364a19defb55080e7c210d1",
+      "stl_sha256": "2281d3d853f81e5cdbfe68efb76825eda8010056c2b8c6d69081e842944b9b58"
     },
     "v2_conformal_shell_4p5": {
       "core_mm3": 502989.4,
-      "reduction_pct": 61.2,
-      "reason": "shallow overhang ceiling + hanging ridge; needs support 12014.5 mm2"
+      "reduction_pct": 61.23,
+      "shells": 2,
+      "need_support_mm2": 12014.5,
+      "reason": "shallow overhang ceiling + hanging ridge; needs support 12014.5 mm2",
+      "archive_step": "06_kaikuo_hollow_mod/iterations/print_aura4_plate2_core_base_x4_v2_conformal_shell_4p5.step",
+      "archive_stl": "06_kaikuo_hollow_mod/iterations/print_aura4_plate2_core_base_x4_v2_conformal_shell_4p5_core_cream_petg.stl",
+      "step_sha256": "9b78679293399af211f0cbb77c6bd69a70de8d63101fc40f44d2aa8bae08f1e2",
+      "stl_sha256": "7d4a1fd21e755d01957b3ba82298c6da751eb542d9321874f66cdb7b54306337"
     }
+  },
+  "iterations_archive": {
+    "folder": "06_kaikuo_hollow_mod/iterations/",
+    "contents": "rebuilt models of the 3 rejected candidates (v0/v1/v2): 5-solid STEP + watertight core STL each; overview figure 00_iterations_overview.png; README.md",
+    "rebuild_verification": "volumes/shells/overhang match the historical records: 843336.8 / 863076.7 / 502989.4 mm3, shells 1/1/2, need-support 12791.6 / 258.4 / 12014.5 mm2",
+    "note": "v0 had no saved solid historically; rebuilt from recorded parameters (profile r,z + floor z=15 + pillar r=34)"
   },
   "design_constraints": {
     "maximize": "volume removed under bowl shell",

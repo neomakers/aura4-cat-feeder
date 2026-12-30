@@ -83,7 +83,7 @@ AURA4_CatFeeder_Archive/
 ├── 03_interactive_demo/               # 浏览器双击即看的独立 3D 装配演示 HTML
 ├── 04_verification_and_renders/       # 审计 JSON、剖面特写、四视图、后侧对位齿与 SolidCraft 截图
 ├── 05_design_concepts/                # 外观方案 A/B/C、旗舰概念图与花朵/猫爪意向图
-├── 06_kaikuo_hollow_mod/              # kaikuo 分支：plate2 45° 自支撑轻量化内腔改版（说明/思考流程/提示词日志/校验/预览）
+├── 06_kaikuo_hollow_mod/              # kaikuo 分支：plate2 45° 自支撑轻量化内腔改版（说明/思考流程/提示词日志/校验/预览/三版废弃模型留档）
 ├── 06_reference_media/                # 参考不锈钢碗视频（130×62 mm）
 └── releases/                          # 便携发布包 AURA4_V5_PrintPackage.zip 与 SHA256SUMS.txt
 ```

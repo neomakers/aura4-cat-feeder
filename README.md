@@ -49,7 +49,7 @@
 | `plate4a_comfort_bridge_x3` | **×3** | `98.0 × 52.0 × 11.0` | 暖米白 PETG + 炭黑 TPU 底 | **0 支撑**（默认防挤 232 mm 节距） |
 | `plate4b_tight_key_x3` | 备选 ×3 | `84.0 × 52.0 × 11.0` | 暖米白 PETG + 炭黑 TPU 底 | **0 支撑**（紧凑 218 mm 节距） |
 
-> **轻量化改版（`kaikuo` 分支，2026-12-30）**：`plate2` 核心底座已换成 45° 自支撑“帐篷顶”内腔版本——核心 `1,297,350 → 686,425 mm³`（**−47.1 %**，PETG `1,648 → 872 g/件`，4 件共省约 `3.1 kg`），碗窝 4.5 mm 随形壳、Ø42 排水孔、4 头外牙、燕尾接口与外形尺寸全部不变，免支撑直打。改版说明与逐轮记录见 [`06_kaikuo_hollow_mod/`](06_kaikuo_hollow_mod/)。
+> **轻量化改版（`kaikuo` 分支，2026-12-30）**：`plate2` 核心底座已换成 45° 自支撑“帐篷顶”内腔版本——核心 `1,297,350 → 686,425 mm³`（**−47.1 %**，PETG `1,648 → 872 g/件`，4 件共省约 `3.1 kg`），碗窝 4.5 mm 随形壳、Ø42 排水孔、4 头外牙、燕尾接口与外形尺寸全部不变，免支撑直打。改版说明、完整设计思路与逐轮记录见 [`06_kaikuo_hollow_mod/`](06_kaikuo_hollow_mod/)。
 
 > **首件试打建议**：开打全套前，先单独打印 **1 颗 `plate1c` 螺母** + **截取 `plate1a` 一小段半螺柱** 试拧，确认所用 PETG 耗材的实测收缩手感顺滑后再批量上机。详细车间工艺见 [`01_print_files/00_师傅打印工艺说明.txt`](01_print_files/00_师傅打印工艺说明.txt)。
 
@@ -83,7 +83,7 @@ AURA4_CatFeeder_Archive/
 ├── 03_interactive_demo/               # 浏览器双击即看的独立 3D 装配演示 HTML
 ├── 04_verification_and_renders/       # 审计 JSON、剖面特写、四视图、后侧对位齿与 SolidCraft 截图
 ├── 05_design_concepts/                # 外观方案 A/B/C、旗舰概念图与花朵/猫爪意向图
-├── 06_kaikuo_hollow_mod/              # kaikuo 分支：plate2 45° 自支撑轻量化内腔改版（说明/提示词日志/校验/预览）
+├── 06_kaikuo_hollow_mod/              # kaikuo 分支：plate2 45° 自支撑轻量化内腔改版（说明/思考流程/提示词日志/校验/预览）
 ├── 06_reference_media/                # 参考不锈钢碗视频（130×62 mm）
 └── releases/                          # 便携发布包 AURA4_V5_PrintPackage.zip 与 SHA256SUMS.txt
 ```

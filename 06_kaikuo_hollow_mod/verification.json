@@ -14,8 +14,18 @@
     "all other plates (1a/1b/1c/3/4a/4b) and 02..05 folders"
   ],
   "solids_mm3": {
-    "baseline": { "core_cream_petg": 1297350.5, "plinth_charcoal_tpu": 110533.9, "bowl_pad": 360.0, "bowl_pad_count": 3 },
-    "modified": { "core_cream_petg": 686425.2, "plinth_charcoal_tpu": 110533.9, "bowl_pad": 360.0, "bowl_pad_count": 3 },
+    "baseline": {
+      "core_cream_petg": 1297350.5,
+      "plinth_charcoal_tpu": 110533.9,
+      "bowl_pad": 360.0,
+      "bowl_pad_count": 3
+    },
+    "modified": {
+      "core_cream_petg": 686425.2,
+      "plinth_charcoal_tpu": 110533.9,
+      "bowl_pad": 360.0,
+      "bowl_pad_count": 3
+    },
     "cavity_removed": 610925.3,
     "core_reduction_pct": 47.09,
     "core_step_valid": true,
@@ -25,13 +35,54 @@
   "cavity": {
     "type": "closed axisymmetric void (world Z), 45-degree self-supporting tent roof",
     "floor_z_mm": 16.0,
-    "roof_profile_r_z_mm": [[16.2, 16.0], [68.0, 67.8], [77.5, 58.3]],
+    "roof_profile_r_z_mm": [
+      [
+        16.2,
+        16.0
+      ],
+      [
+        68.0,
+        67.8
+      ],
+      [
+        77.5,
+        58.3
+      ]
+    ],
     "roof_slope_deg_from_horizontal": 45.0,
     "outer_radius_mm": 77.5,
     "roof_region_volume_mm3": 631528,
     "drain_tube_shell_offset_mm": 4.5,
-    "wall_thickness_mm": { "bowl_shell_nominal": 4.5, "roof_to_bowl_pocket_min_approx": 4.83, "outer_wall": [4.9, 5.3], "floor": 4.0 },
-    "envelope_untouched_check": { "core_intersect_envelope_baseline_mm3": 179373.0, "core_intersect_envelope_modified_mm3": 179373.0 }
+    "wall_thickness_mm": {
+      "bowl_shell_nominal": 4.5,
+      "roof_to_bowl_pocket_min_approx": 4.83,
+      "outer_wall": [
+        4.9,
+        5.3
+      ],
+      "floor": 4.0
+    },
+    "envelope_untouched_check": {
+      "core_intersect_envelope_baseline_mm3": 179373.0,
+      "core_intersect_envelope_modified_mm3": 179373.0
+    },
+    "drain_tube_overlap_mm3": 20602.7,
+    "cavity_removed_check_mm3": 610925.3,
+    "roof_to_envelope_min_gap_mm": {
+      "value": 0.33,
+      "at_r_mm": 50.7,
+      "note": "rising 45deg line z=r-0.2 vs Bmin(r); roof to bowl pocket surface = 4.5 + 0.33 = 4.83 mm"
+    },
+    "ridge_peak": {
+      "r_mm": 68.0,
+      "z_mm": 67.8,
+      "envelope_Bmin_at_peak_mm": 68.22,
+      "gap_mm": 0.42
+    },
+    "wall_end": {
+      "r_mm": 77.5,
+      "z_mm": 58.3
+    }
   },
   "mesh": {
     "file": "01_print_files/stl/print_aura4_plate2_core_base_x4_core_cream_petg.stl",
@@ -40,25 +91,124 @@
     "triangles": 14894,
     "bodies": 2,
     "volume_mm3": 686427.5,
-    "bounds_mm": [[-88.49, -88.5, 5.5], [88.5, 88.5, 124.08]],
+    "bounds_mm": [
+      [
+        -88.49,
+        -88.5,
+        5.5
+      ],
+      [
+        88.5,
+        88.5,
+        124.08
+      ]
+    ],
     "generator": "OCP BRepMesh_IncrementalMesh(0.03, False, 0.15, True) + per-face triangle dump, 1e-4 mm vertex merge"
   },
   "overhang_audit_mm2": {
     "rule": "downward-facing triangles (n_z<0), angle from vertical phi; needs support if phi<44 deg; bed-contact bottom faces (z<12.02, n_z<-0.99) excluded",
-    "baseline_solid": { "need_support": 258.3, "band_44_46": 3353.3, "gt_46": 27805.1 },
-    "conformal_v2_rejected": { "need_support": 12014.5, "band_44_46": 4179.3, "gt_46": 61566.1 },
-    "final_v3": { "need_support": 258.3, "band_44_46": 26948.0, "gt_46": 28210.0 },
+    "baseline_solid": {
+      "need_support": 258.3,
+      "band_44_46": 3353.3,
+      "gt_46": 27805.1
+    },
+    "conformal_v2_rejected": {
+      "need_support": 12014.5,
+      "band_44_46": 4179.3,
+      "gt_46": 61566.1
+    },
+    "final_v3": {
+      "need_support": 258.3,
+      "band_44_46": 26948.0,
+      "gt_46": 28210.0
+    },
     "new_roof_area_45deg": 23595.0,
     "note": "258.3 mm2 is inherited from the original design (3 bowl-pad recess bridges 4 mm wide = 216 mm2 + thread start/stop slivers ~42 mm2); new cavity adds 0 mm2 of sub-44deg overhang."
   },
   "mass": {
     "petg_g_cm3": 1.27,
     "tpu_g_cm3": 1.21,
-    "core_petg_g": { "baseline": 1647.6, "modified": 871.8, "saved_per_piece": 775.8, "saved_per_set_of_4": 3103.5 },
-    "plate_total_g": { "baseline": 1782.7, "modified": 1006.8, "reduction_pct": 43.5 }
+    "core_petg_g": {
+      "baseline": 1647.6,
+      "modified": 871.8,
+      "saved_per_piece": 775.8,
+      "saved_per_set_of_4": 3103.5
+    },
+    "plate_total_g": {
+      "baseline": 1782.7,
+      "modified": 1006.8,
+      "reduction_pct": 43.5
+    }
   },
   "rejected_iterations": {
-    "v1_cone_from_bottom": { "core_mm3": 863077, "reduction_pct": 33.5, "reason": "cavity position not following bowl offset" },
-    "v2_conformal_shell_4p5": { "core_mm3": 502989.4, "reduction_pct": 61.2, "reason": "shallow overhang ceiling + hanging ridge; needs support 12014.5 mm2" }
-  }
+    "v1_cone_from_bottom": {
+      "core_mm3": 863077,
+      "reduction_pct": 33.5,
+      "reason": "cavity position not following bowl offset"
+    },
+    "v2_conformal_shell_4p5": {
+      "core_mm3": 502989.4,
+      "reduction_pct": 61.2,
+      "reason": "shallow overhang ceiling + hanging ridge; needs support 12014.5 mm2"
+    }
+  },
+  "design_constraints": {
+    "maximize": "volume removed under bowl shell",
+    "subject_to": [
+      "roof <= bowl-shell envelope Bmin(r) (shell >= 4.5 mm everywhere)",
+      "|df/dr| >= 1 (45 deg) self-supporting roof",
+      "axisymmetric about world Z",
+      "floor z=16, outer radius 77.5",
+      "interfaces untouched (pocket, drain, pads, thread, dovetails, envelope)"
+    ],
+    "solution_family": "ridge (rise 45deg -> peak -> fall 45deg); unconstrained optimum rp=68.05 hp=68.18 V=637890; chosen with 0.2 mm margin rp=68.0 hp=67.8 r0=16.2 wall_end=58.3 V=631528",
+    "alternative_single_cone_to_wall": {
+      "C": -5.98,
+      "r0": 21.98,
+      "V_mm3": 571259
+    }
+  },
+  "slope_sensitivity": [
+    {
+      "m": 1.0,
+      "angle_deg": 45.0,
+      "r0_mm": 16.2,
+      "region_volume_mm3": 631528,
+      "core_mm3_est": 686425,
+      "reduction_pct_est": 47.1
+    },
+    {
+      "m": 1.05,
+      "angle_deg": 46.4,
+      "r0_mm": 18.67,
+      "region_volume_mm3": 616710,
+      "core_mm3_est": 701200,
+      "reduction_pct_est": 46.0
+    },
+    {
+      "m": 1.1,
+      "angle_deg": 47.7,
+      "r0_mm": 20.91,
+      "region_volume_mm3": 602571,
+      "core_mm3_est": 715400,
+      "reduction_pct_est": 44.9
+    },
+    {
+      "m": 1.15,
+      "angle_deg": 49.0,
+      "r0_mm": 22.96,
+      "region_volume_mm3": 589093,
+      "core_mm3_est": 728900,
+      "reduction_pct_est": 43.8
+    },
+    {
+      "m": 1.2,
+      "angle_deg": 50.2,
+      "r0_mm": 24.83,
+      "region_volume_mm3": 576251,
+      "core_mm3_est": 741700,
+      "reduction_pct_est": 42.8
+    }
+  ],
+  "slope_sensitivity_note": "core_mm3_est assumes drain-tube overlap 20602.7 mm3 unchanged; only m=1.00 is built and measured (686425.2)."
 }

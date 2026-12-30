@@ -71,8 +71,9 @@ new_core = original_core − cavity
 
 | 文件 | 内容 |
 | :--- | :--- |
-| `README.md` | 本说明 |
-| `PROMPT_AND_STEPS.md` | 本次 17 轮提示词原文与每轮生成结果 |
+| `README.md` | 本说明（改版结果、几何定义、验证数据） |
+| `DESIGN_THINKING.md` | **设计方法与完整思考流程**：约束、v1/v2 弯路复盘、可打印性判据的形式化、可行域求解与余量取值、验证闭环、敏感度与可复用经验 |
+| `PROMPT_AND_STEPS.md` | 本次 18 轮提示词原文与每轮生成结果 |
 | `verification.json` | 机器可读校验数据（体积、壳数、悬垂审计、网格、质量） |
 | `assets/01_evolution_sections.png` | 原版 / 随形 4.5 mm（废弃）/ 45° 帐篷顶 三版 XZ 剖面对比 |
 | `assets/02_final_3view_section.png` | 最终版 YZ / XZ 剖面 + 半剖 3D |

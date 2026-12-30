@@ -181,6 +181,27 @@
     "rebuild_verification": "volumes/shells/overhang match the historical records: 843336.8 / 863076.7 / 502989.4 mm3, shells 1/1/2, need-support 12791.6 / 258.4 / 12014.5 mm2",
     "note": "v0 had no saved solid historically; rebuilt from recorded parameters (profile r,z + floor z=15 + pillar r=34)"
   },
+  "evolution": {
+    "summary": "4 candidate designs; original -> v0 stepped -> v1 single 45deg cone -> v2 conformal 4.5mm -> v3 45deg tent (adopted)",
+    "artifacts": {
+      "evolution_doc": "06_kaikuo_hollow_mod/EVOLUTION.md",
+      "interactive_demo": "06_kaikuo_hollow_mod/evolution_demo.html",
+      "overview_figure": "06_kaikuo_hollow_mod/assets/03_evolution_steps.png",
+      "models": "06_kaikuo_hollow_mod/iterations/ (v0/v1/v2) + 01_print_files/ (v3)"
+    },
+    "stages": [
+      {"step": 0, "id": "orig", "core_mm3": 1297350.5, "reduction_pct": 0, "shells": 1, "need_support_mm2": 258.3, "verdict": "start"},
+      {"step": 1, "id": "v0_stepped_cavity", "core_mm3": 843336.8, "reduction_pct": -35.0, "shells": 1, "need_support_mm2": 12791.6, "verdict": "rejected",
+       "trigger": "first idea: hollow material above the bottom by height in 3 steps"},
+      {"step": 2, "id": "v1_cone_from_bottom", "core_mm3": 863076.7, "reduction_pct": -33.47, "shells": 1, "need_support_mm2": 258.4, "verdict": "rejected",
+       "trigger": "v0 flat roofs need support -> replace by one 45deg conical roof",
+       "geometry_note": "single 45deg cone Z=r-5.6 rising OUTWARD from floor z=15 / central pillar r=34 (z=28.4) up to outer wall r=72 (z=66.4); cone apex (r=0, z=-5.6) lies below the floor, so the cavity roof is a low-inner/high-outer one-way slope, no ridge (opposite of v3 tent which rises then falls)"},
+      {"step": 3, "id": "v2_conformal_shell_4p5", "core_mm3": 502989.4, "reduction_pct": -61.23, "shells": 2, "need_support_mm2": 12014.5, "verdict": "rejected",
+       "trigger": "user correction: cavity must follow the bowl pocket with a 4-5 mm offset shell"},
+      {"step": 4, "id": "v3_tent", "core_mm3": 686425.2, "reduction_pct": -47.09, "shells": 2, "need_support_mm2": 258.3, "verdict": "adopted",
+       "trigger": "v2 dish roof unprintable -> maximize axisymmetric roof under bowl-shell envelope Bmin(r) with |df/dr|>=1 (ridge solution)"}
+    ]
+  },
   "design_constraints": {
     "maximize": "volume removed under bowl shell",
     "subject_to": [

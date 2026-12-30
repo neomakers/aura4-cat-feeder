@@ -72,11 +72,14 @@ new_core = original_core − cavity
 | 文件 | 内容 |
 | :--- | :--- |
 | `README.md` | 本说明（改版结果、几何定义、验证数据） |
+| `EVOLUTION.md` | **演化史（这块底座怎么进化的）**：原版 → v0 三台阶 → v1 单锥顶 → v2 随形 4.5 mm → v3 45° 帐篷顶；每步"触发 / 改法 / 数据 / 判定"，含三次认识升级 |
+| `evolution_demo.html` | **交互演示**（standalone，双击即看）：5 步切换；可旋转 3D 简化实体 + Y=0 的 XZ 剖面 + 每步指标/判定 + 对比表 + 自动播放（← → 键） |
 | `DESIGN_THINKING.md` | **设计方法与完整思考流程**：约束、v1/v2 弯路复盘、可打印性判据的形式化、可行域求解与余量取值、验证闭环、敏感度与可复用经验 |
-| `PROMPT_AND_STEPS.md` | 本次 19 轮提示词原文与每轮生成结果 |
+| `PROMPT_AND_STEPS.md` | 本次 22 轮提示词原文与每轮生成结果 |
 | `verification.json` | 机器可读校验数据（体积、壳数、悬垂审计、网格、质量） |
 | `assets/01_evolution_sections.png` | 原版 / 随形 4.5 mm（废弃）/ 45° 帐篷顶 三版 XZ 剖面对比 |
 | `assets/02_final_3view_section.png` | 最终版 YZ / XZ 剖面 + 半剖 3D |
+| `assets/03_evolution_steps.png` | 五阶段演化总览：5 面板 XZ 剖面 + 核心体积 / 需支撑悬垂对照 |
 | `iterations/` | **三个被否决版本的模型留档**（v0 三台阶 / v1 单锥顶 / v2 随形 4.5 mm）：每版 5 实体 STEP + 水密核心 STL；`iterations/00_iterations_overview.png` 四版剖面总览；`iterations/README.md` 参数与校验 |
 
 被替换的打印文件（`01_print_files/`）：
